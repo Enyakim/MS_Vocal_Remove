@@ -1,8 +1,8 @@
 MSVocalTool 客户演示说明
 =========================
 
-1) 运行方式
-- 双击 MSVocalTool.exe
+1) 项目描述
+- 人声分离的传统实现
 
 2) 基本操作
 - Input: 选择输入音频文件（wav/flac/aiff 等）
