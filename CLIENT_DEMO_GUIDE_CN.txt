@@ -1,0 +1,31 @@
+MSVocalTool 客户演示说明
+=========================
+
+1) 运行方式
+- 双击 MSVocalTool.exe
+
+2) 基本操作
+- Input: 选择输入音频文件（wav/flac/aiff 等）
+- Output: 选择输出文件路径（建议 wav）
+- 点击 "Load + Visualize Input" 可查看输入波形
+- 点击 "Run Processing" 开始处理并导出
+
+3) 三种处理模式
+- Vocal Remove (Karaoke): 常规人声消除，适合保留伴奏
+- Vocal Extract (Approx): 近似提取中置人声
+- Audacity-like hard cancel: 硬相消中置（更接近 Audacity 反相法）
+
+4) 关键参数建议
+- atten_db（remove 模式）:
+  -12 到 -30 通常较平衡；越小（更负）人声抑制越强，但误伤伴奏越大
+- boost_db（extract 模式）:
+  3 到 9 通常较稳；过大可能带来失真与乐器串音
+- Fullband:
+  开启后全频处理，效果更激进，但副作用更明显
+- low_hz / high_hz:
+  非 fullband 时生效，默认 120~7000Hz
+
+5) 注意事项
+- 最适合“主唱居中”的立体声歌曲
+- 对重混响、重立体声扩展素材效果会下降
+- 单声道素材不适合此类 M/S 方案做高质量分离

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+
+*.wav
+*.flac
+*.aiff
+*.aif
+
+*.zip
+
